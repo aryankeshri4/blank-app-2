@@ -1,6 +1,5 @@
 import streamlit as st
-
-st.title("🎈 My new app")
-st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
-)
+from google.genai import client 
+client = client()
+task_input = st.text_input("read")
+st.write(client.models.generate_content(model="gemini-2.5-flash", contents=task_input).text)
