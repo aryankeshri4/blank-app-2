@@ -4,5 +4,4 @@ name = st.text_input('apka naam')
 if st.button('submit'):                    
  st.write(f"Hello,{name}")
 st.write("welcome to my app")
-<style>.stApp{background-color:#fpf2f6;}</style>",unsafe_allow_html=True
-              
+st.markdown(<style>.stApp{background-color:#fpf2f6;}</style>",unsafe_allow_html=True             
